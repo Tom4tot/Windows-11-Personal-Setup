@@ -175,3 +175,13 @@ Thanks to [Duttyend](https://github.com/duttyend) for the tips and suggestions!
     	- `toolkit.telemetry.unified` → false
      	- `browser.ml.enable` → false (turns off AI, a kill switch should be available with Firefox 148)
 - Change "model" name under PC's name: regedit → `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\OEMInformation` → string: Model → data: *model*
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=tom4tot%2Fwindows-11-personal-setup&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tom4tot/windows-11-personal-setup&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tom4tot/windows-11-personal-setup&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=tom4tot/windows-11-personal-setup&type=date&legend=top-left" />
+ </picture>
+</a>
